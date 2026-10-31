@@ -88,7 +88,7 @@ function StudioCard({ version }: { version: string | null }) {
         <span className="dk-studio-eyebrow">A 42 Pixel Studios production</span>
         <h2 className="dk-studio-title">Oxitailr</h2>
         <p className="dk-studio-by">
-          Developed by <strong>Marcy Kuhn</strong>
+          Developed by <strong>MarcelineVPQ</strong>
           {version && <span className="dk-studio-version"> · v{version}</span>}
         </p>
         <div className="dk-studio-links">
@@ -109,7 +109,7 @@ function StudioCard({ version }: { version: string | null }) {
             </a>
           ))}
         </div>
-        <small className="dk-studio-copy">© {new Date().getFullYear()} 42 Pixel Studios — a Marcy Kuhn production.</small>
+        <small className="dk-studio-copy">© {new Date().getFullYear()} 42 Pixel Studios — a MarcelineVPQ production.</small>
       </div>
     </section>
   );
