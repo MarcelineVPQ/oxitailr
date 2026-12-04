@@ -19,6 +19,9 @@ the egui app.
 ## Features
 
 - In-app editors for filter presets, highlight rules and alerts (today: the config file).
+- **File size and line count in the bottom bar.** The original terminal version shows the log file's size and its
+  line count as two separate items in its bottom status bar; the rewrite doesn't show either (Marcy 2026-10-26).
+  For when the app is revisited.
 
 ## Ideas, not decided
 
